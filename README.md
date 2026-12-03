@@ -12,3 +12,11 @@ AI assistant for Bworld interiors that answers customer questions ONLY from the 
 pip install -r requirements.txt
 # add your key to .env
 uvicorn app.main:app --reload
+
+```
+## Tech
+- **Python**
+- **FastAPI**
+- **OpenAI API**
+- **Pytest**
+
